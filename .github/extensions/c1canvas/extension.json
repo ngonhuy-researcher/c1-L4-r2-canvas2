@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "initialization": "module",
+  "canvases": [
+    { "id": "c1canvas", "displayName": "C1 Canvas", "description": "c1-L4 round-2 test canvas" }
+  ]
+}
